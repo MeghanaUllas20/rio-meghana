@@ -82,6 +82,7 @@ The backend uses SQLAlchemy and Alembic, which are fully configured and verified
    ```cmd
    cd backend
    alembic upgrade head
+   
    ```
 4. Verify the database tables were created successfully using a DB client (e.g., pgAdmin, psql).
 *Note: Our automated test suite natively mocks the database via SQLite to preserve the integrity of local environments. PostgreSQL integration must be verified manually during final staging.*
